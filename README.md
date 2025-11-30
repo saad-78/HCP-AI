@@ -1,5 +1,4 @@
 # AI-First CRM - HCP Interaction Module
-**Round 1 Technical Assignment**
 
 ## Architecture
 This project implements an AI-First CRM where a field representative can log interactions via a Structured Form or a Conversational Agent. 
@@ -31,7 +30,7 @@ npm start
 
 
 
-## Features (Task 1)
+## Features
 1. **Dual Interface:** Real-time sync between Manual Form and AI Chat.
 2. **Compliance Guardrails:** Auto-detection of non-compliant terms (e.g., "guarantee").
 3. **Context Awareness:** Agent recalls previous HCP interactions before logging.
